@@ -88,8 +88,6 @@ Passionate about building scalable data pipelines, ETL/ELT workflows, and cloud-
 
 ### 🔄 Data Engineering & Infrastructure
 
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
 ### 🔧 Development Tools
@@ -151,8 +149,6 @@ A structured collection of my solutions to **LeetCode problems**, documenting my
 - 🔄 ETL / ELT Pipeline Development
 - ☁️ AWS Data Engineering
 - ❄️ Snowflake
-- 🌬️ Apache Airflow
-- 📡 Apache Kafka
 - 🏗️ Terraform
 - 🧠 Data Structures & Algorithms
 - 🏛️ Data System Design
