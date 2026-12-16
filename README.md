@@ -1,15 +1,15 @@
 <h1 align="center">Hi, I'm Sai Teja Kolagani 👋</h1>
-<p align="center"><b>Cloud & Data Engineer</b> · AWS · Python · SQL · Snowflake</p>
+<p align="center"><b>AWS Data Engineer</b> · AWS · Python · SQL · Snowflake</p>
 <p align="center">Bengaluru, India · <a href="https://www.linkedin.com/in/sai-teja-kolagani">LinkedIn</a> · <a href="mailto:saiteja.kolagani@gmail.com">Email</a></p>
 
 ---
 
 ## 👨‍💻 About me
 
-I'm a Cloud & Data Engineer at **Tata Consultancy Services (TCS)** with 2+ years of experience supporting AWS and Snowflake data pipelines on an enterprise event-integration platform.
+I'm a AWS Data Engineer at **Tata Consultancy Services (TCS)** with 2+ years of experience supporting AWS and Snowflake data pipelines on an enterprise event-integration platform.
 
-- 🔄 Keep a scheduled, bidirectional sync of **~200 events/day** running between enterprise CRM systems and third-party event platforms, orchestrated by **250+ Step Functions workflows** (Lambda, Glue, EventBridge)
-- 📊 Built a **Glue → Snowflake monitoring pipeline** that replaced daily manual workflow checks with a single query showing each workflow's latest status
+- 🔄 Keep a scheduled, bidirectional sync of **~200 events/day** running between enterprise CRM systems and third-party event platforms, orchestrated by **Step Function workflows** (Lambda, Glue, EventBridge). And supporting **250+ Step Functions in Production***.
+- 📊 Built a **Glue → Snowflake monitoring pipeline** that replaced daily manual workflow checks with a single query showing each Step Function workflow's latest status
 - 🐞 Closed **21+ Azure DevOps bugs** and deployed fixes across **DEV, QA and PROD** using Terraform
 - 🔍 Strong on **idempotent loads, reconciliation, root cause analysis and failure recovery**
 - 🧑‍🤝‍🧑 Acting point of contact for a 10-member AWS Integration Support team
