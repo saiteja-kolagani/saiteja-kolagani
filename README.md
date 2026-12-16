@@ -41,15 +41,15 @@ flowchart LR
 | **Incremental Gold** | Snowflake `MERGE` into `DIM_CUSTOMER`, `DIM_FILM`, `DIM_STORE`, `FACT_RENTAL`, `FACT_PAYMENT`; a per-target DynamoDB watermark only advances after a successful write |
 | **Observability** | Step Functions execution history, CloudWatch logs, Snowflake audit data |
 
-**Stack:** Python · Pandas · PyArrow · AWS Lambda · S3 · Step Functions · DynamoDB · CloudWatch · Snowflake · SQL
+**Stack:** Python · Pandas · PyArrow · NumPy · AWS Lambda · S3 · Step Functions · DynamoDB · CloudWatch · Snowflake · SQL
 
-👉 **[View the repository](https://github.com/saiteja-kolagani/DataForge-DVD-Rental)**
+👉 **[View the repository](https://github.com/saiteja-kolagani/dataforge-dvd-rental-platform.git)**
 
 ## 🛠️ Tech stack
 
 | | |
 |---|---|
-| **Languages** | Python, SQL, Pandas, PyArrow |
+| **Languages** | Python, SQL, Pandas, PyArrow, NumPy |
 | **AWS** | Glue, Lambda, S3, Step Functions, EventBridge, CloudWatch, DynamoDB, IAM, Secrets Manager |
 | **Data warehouse** | Snowflake, ODS design, incremental loads, MERGE/UPSERT, stored procedures |
 | **Data engineering** | ETL/ELT, Medallion architecture, idempotent processing, data quality validation, reconciliation, failure recovery, RCA |
