@@ -8,7 +8,7 @@
 
 I'm a AWS Data Engineer at **Tata Consultancy Services (TCS)** with 2+ years of experience supporting AWS and Snowflake data pipelines on an enterprise event-integration platform.
 
-- 🔄 Keep a scheduled, bidirectional sync of **~200 events/day** running between enterprise CRM systems and third-party event platforms, orchestrated by **Step Function workflows** (Lambda, Glue, EventBridge). And supporting **250+ Step Functions in Production***.
+- 🔄 Keep a scheduled, bidirectional sync of **~200 events/day** running between enterprise CRM systems and third-party event platforms, orchestrated by **Step Function workflows** (Lambda, Glue, EventBridge). And supporting **250+ Step Functions in Production**.
 - 📊 Built a **Glue → Snowflake monitoring pipeline** that replaced daily manual workflow checks with a single query showing each Step Function workflow's latest status
 - 🐞 Closed **21+ Azure DevOps bugs** and deployed fixes across **DEV, QA and PROD** using Terraform
 - 🔍 Strong on **idempotent loads, reconciliation, root cause analysis and failure recovery**
